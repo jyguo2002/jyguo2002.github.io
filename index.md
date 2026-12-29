@@ -13,12 +13,11 @@ layout: homepage
     </div>
   </aside>
   <div class="hero-copy">
-    <p class="eyebrow">Statistics · Evaluation · Learning</p>
     <h1 id="name">Jingyi Guo <span class="chinese-name" lang="zh">郭竞一</span></h1>
     <p class="role">Ph.D. Student in Statistics · Pennsylvania State University</p>
+    <p>I am a Ph.D. student in Statistics at <a href="https://www.psu.edu/">Penn State</a>, where I am fortunate to be advised by Professors <a href="https://runzelipsu.github.io/">Runze Li</a> and <a href="https://lingzhou-xue.github.io/">Lingzhou Xue</a>. Previously, I received my B.S. in Statistics with a minor in Computer Science from the <a href="https://en.ustc.edu.cn/">University of Science and Technology of China</a> in 2024.</p>
     <p>I develop statistical methods for <strong>evaluating and improving machine learning systems</strong>. My research connects LLM evaluation, experimental design, and continual learning, with an emphasis on drawing reliable conclusions from limited data.</p>
-    <p>I am a Ph.D. student at <a href="https://www.psu.edu/">Penn State</a>, advised by Professors <strong>Runze Li</strong> and <strong>Lingzhou Xue</strong>. Previously, I received my B.S. in Statistics with a minor in Computer Science from the <a href="https://en.ustc.edu.cn/">University of Science and Technology of China</a> in 2024. I expect to graduate in May 2028.</p>
-    <p class="research-line">My current questions: <strong>Did the model really improve?</strong> How much can we learn from a small labeling budget? What should we preserve as tasks change?</p>
+    <p class="research-line">I'm looking for <strong>2027 summer research internships</strong>. I'm also open to research collaborations. Feel free to <a href="mailto:jxg6178@psu.edu">reach out</a>!</p>
   </div>
 </section>
 
@@ -32,6 +31,7 @@ layout: homepage
   <details class="older-news"><summary>Earlier milestones</summary><ul class="news-list"><li><time class="news-date" datetime="2024-06">Jun 2024</time><span>I completed my B.S. in Statistics and Computer Science minor at USTC.</span></li><li><time class="news-date" datetime="2022">2022</time><span>I received First Prize in the Chinese Mathematics Competitions.</span></li></ul></details>
 </section>
 
+<!-- Research Focus is temporarily hidden; retain this section for future use.
 <section class="section" id="research" aria-labelledby="research-title">
   <div class="section-heading"><h2 id="research-title">Research Focus</h2><span class="section-note">Questions that guide my work</span></div>
   <div class="focus-grid">
@@ -52,8 +52,11 @@ layout: homepage
   </div>
 </section>
 
+-->
+
 <section class="section" id="publications" aria-labelledby="publications-title">
   <div class="section-heading"><h2 id="publications-title">Selected Publications</h2><a href="https://scholar.google.com/citations?user=S6P8s3AAAAAJ&amp;hl=en">Google Scholar ↗</a></div>
+  <p class="section-note"><strong>*Bold</strong> indicates first or co-first authorship.</p>
   <article class="publication" id="paper-spcl">
     <figure class="paper-figure"><img src="./assets/img/spcl-overview.svg" alt="SP-CL schematic: accumulated information and a new task produce a sparse estimate matching pooled Lasso." width="600" height="360" loading="lazy"></figure>
     <div><div class="venue"><span class="badge accepted">ICLR 2027</span><span>Accepted</span></div>
@@ -68,7 +71,7 @@ layout: homepage
     <div><div class="venue"><span class="badge">Under review</span><span>COLING 2027</span></div>
       <h3 class="paper-title">Pair, Freeze, Correct: Auditing Model Updates with Few Reference Labels</h3>
       <p class="paper-summary">We pair responses from two model versions and correct automated evaluations with a small set of reference labels. At the same 200-label budget, median estimation RMSE falls by 30–69% across four math and QA settings.</p>
-      <p class="authors">Zhengtao Gui<sup>*</sup>, <strong>Jingyi Guo</strong><sup>*</sup>, Weining Shen</p>
+      <p class="authors"><strong>Zhengtao Gui</strong><sup>*</sup>, <strong>Jingyi Guo</strong><sup>*</sup>, Weining Shen</p>
       <p class="contribution">* Equal contribution</p>
     </div>
   </article>
@@ -77,7 +80,7 @@ layout: homepage
     <div><div class="venue"><span class="badge">Under review</span><span>NAACL 2027</span></div>
       <h3 class="paper-title">Is It the Edit or the Rerun? Decomposing Recorded Repairs in Reflective Prompt Optimization</h3>
       <p class="paper-summary">A repaired answer does not always mean a better prompt. Across four GEPA tasks, reruns alone reproduce at least 45% of the gains attributed to edits on the original failures.</p>
-      <p class="authors">Zhengtao Gui, Liner Xiang, <strong>Jingyi Guo</strong>, Weining Shen</p>
+      <p class="authors"><strong>Zhengtao Gui</strong>, Liner Xiang, Jingyi Guo, Weining Shen</p>
     </div>
   </article>
 </section>
