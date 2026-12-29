@@ -71,7 +71,7 @@ layout: homepage
     <div><div class="venue"><span class="badge">Under review</span><span>COLING 2027</span></div>
       <h3 class="paper-title">Pair, Freeze, Correct: Auditing Model Updates with Few Reference Labels</h3>
       <p class="paper-summary">We pair responses from two model versions and correct automated evaluations with a small set of reference labels. At the same 200-label budget, median estimation RMSE falls by 30–69% across four math and QA settings.</p>
-      <p class="authors"><strong>Zhengtao Gui</strong><sup>*</sup>, <strong>Jingyi Guo</strong><sup>*</sup>, Weining Shen</p>
+      <p class="authors">Zhengtao Gui<sup>*</sup>, <strong>Jingyi Guo</strong><sup>*</sup>, Weining Shen</p>
       <p class="contribution">* Equal contribution</p>
     </div>
   </article>
@@ -80,7 +80,7 @@ layout: homepage
     <div><div class="venue"><span class="badge">Under review</span><span>NAACL 2027</span></div>
       <h3 class="paper-title">Is It the Edit or the Rerun? Decomposing Recorded Repairs in Reflective Prompt Optimization</h3>
       <p class="paper-summary">A repaired answer does not always mean a better prompt. Across four GEPA tasks, reruns alone reproduce at least 45% of the gains attributed to edits on the original failures.</p>
-      <p class="authors"><strong>Zhengtao Gui</strong>, Liner Xiang, Jingyi Guo, Weining Shen</p>
+      <p class="authors">Zhengtao Gui, Liner Xiang, Jingyi Guo, Weining Shen</p>
     </div>
   </article>
 </section>
