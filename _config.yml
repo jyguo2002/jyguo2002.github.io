@@ -1,3 +1,5 @@
+url: https://jyguo2002.github.io
+baseurl: ""
 # Basic Information 
 title: Jingyi Guo
 position: Ph.D. Student
@@ -9,7 +11,7 @@ email: jxg6178 (at) psu.edu
 # The following information is used to improve the website traffic from search engines, e.g., Google.
 keywords: Jingyi Guo, statistics, LLM evaluation, prompt optimization, continual learning, high-dimensional statistics
 description: Jingyi Guo is a Statistics Ph.D. student at Penn State working on label-efficient LLM evaluation, prompt optimization evaluation, and continual learning.
-canonical: https://jyguo2002.github.io/jyguo2002/
+canonical: https://jyguo2002.github.io/
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
@@ -22,8 +24,8 @@ linkedin: https://www.linkedin.com/in/jingyi-guo-a699a7328/
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
 avatar: ./assets/files/jingyi-linkedin.jpg
-favicon: ./assets/files/jingyi-linkedin.jpg
-favicon_dark: ./assets/files/jingyi-linkedin.jpg
+favicon: /favicon-32x32.png
+favicon_dark: /favicon-32x32.png
 
 # Footnote
 # You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
