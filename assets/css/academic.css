@@ -45,3 +45,7 @@ strong{color:var(--strong)}
 .contact p{font-size:16px}.contact-links{font-size:15px}.site-footer{font-size:13px}
 @media(max-width:900px){.nav-links{font-size:14px;gap:16px}}
 @media(max-width:660px){.wordmark{font-size:20px}.nav-links{font-size:13px;gap:19px;scrollbar-width:none}.nav-links::-webkit-scrollbar{display:none}.social-links a{font-size:12px;padding:5px 8px}.hero h1{font-size:36px}.role{font-size:16px}.hero-copy>p:not(.eyebrow):not(.role){font-size:17px}.research-line{font-size:16px!important}.news-list li{font-size:16px}.news-date{font-size:13px}.section-heading>a,.section-heading .section-note{font-size:13px}.paper-title{font-size:21px}.paper-summary{font-size:16px}.authors{font-size:15px}.section-heading h2{font-size:26px}.focus-card h3{font-size:23px}}
+
+/* Publication illustrations are hidden until redesigned; retain the assets for later use. */
+#publications .paper-figure{display:none}
+#publications .publication{grid-template-columns:minmax(0,1fr)}

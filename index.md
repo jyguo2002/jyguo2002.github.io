@@ -87,7 +87,7 @@ layout: homepage
 
 <section class="section education-grid" id="education" aria-label="Education and honors">
   <div><h2>Education</h2>
-    <article class="timeline-item"><div class="timeline-date">Sep 2024 – Present</div><h3>Pennsylvania State University</h3><p>Ph.D. in Statistics</p><p class="detail">Advisors: Runze Li and Lingzhou Xue<br>University Park, Pennsylvania</p></article>
+    <article class="timeline-item"><div class="timeline-date">September 2024 to present</div><h3>Pennsylvania State University</h3><p>Ph.D. in Statistics</p><p class="detail">Advisors: Runze Li and Lingzhou Xue<br>University Park, Pennsylvania</p></article>
     <article class="timeline-item"><div class="timeline-date">Sep 2020 – Jun 2024</div><h3>University of Science and Technology of China</h3><p>B.S. in Statistics · Minor in Computer Science</p><p class="detail">Hefei, China</p></article>
   </div>
   <div id="honors"><h2>Honors &amp; Awards</h2>
