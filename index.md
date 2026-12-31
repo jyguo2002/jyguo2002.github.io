@@ -24,6 +24,7 @@ layout: homepage
 <section class="section" id="news" aria-labelledby="news-title">
   <div class="section-heading"><h2 id="news-title">News</h2></div>
   <ul class="news-list">
+    <li><time class="news-date" datetime="2026-12-26">Dec 2026</time><span>Our papers <a href="https://arxiv.org/abs/2612.42867">Pair, Freeze, Correct</a> and <a href="https://arxiv.org/abs/2612.42874">Is It the Edit or the Rerun?</a> are now available on arXiv.</span></li>
     <li><span class="news-date">ICLR 2027</span><span><span class="news-highlight">Accepted</span> <a href="#paper-spcl">Score-Preserving Continual Lasso under Task Shift</a> has been accepted to ICLR 2027. See you in San Francisco!</span></li>
     <li><time class="news-date" datetime="2025-06">Summer 2025</time><span>I taught <strong>STAT 414: Introduction to Probability Theory</strong> at Penn State.</span></li>
     <li><time class="news-date" datetime="2024-09">Sep 2024</time><span>I joined the Statistics Ph.D. program at Penn State, supported by a University Graduate Fellowship.</span></li>
@@ -69,18 +70,20 @@ layout: homepage
   <article class="publication" id="paper-pfc">
     <figure class="paper-figure"><img src="./assets/img/pfc-overview.svg" alt="Paired model responses are audited with a small reference-label budget to estimate the performance difference." width="600" height="360" loading="lazy"></figure>
     <div><div class="venue"><span class="badge">Under review</span><span>COLING 2027</span></div>
-      <h3 class="paper-title">Pair, Freeze, Correct: Auditing Model Updates with Few Reference Labels</h3>
+      <h3 class="paper-title"><a href="https://arxiv.org/abs/2612.42867">Pair, Freeze, Correct: Auditing Model Updates with Few Reference Labels</a></h3>
       <p class="paper-summary">We pair responses from two model versions and correct automated evaluations with a small set of reference labels. At the same 200-label budget, median estimation RMSE falls by 30–69% across four math and QA settings.</p>
       <p class="authors">Zhengtao Gui<sup>*</sup>, <strong>Jingyi Guo</strong><sup>*</sup>, Weining Shen</p>
       <p class="contribution">* Equal contribution</p>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2612.42867">arXiv ↗</a><a href="https://arxiv.org/pdf/2612.42867">PDF ↗</a></div>
     </div>
   </article>
   <article class="publication" id="paper-rerun">
     <figure class="paper-figure"><img src="./assets/img/rerun-overview.svg" alt="Controlled comparison of an original failed response, a rerun, and a prompt edit to attribute recorded repairs." width="600" height="360" loading="lazy"></figure>
     <div><div class="venue"><span class="badge">Under review</span><span>NAACL 2027</span></div>
-      <h3 class="paper-title">Is It the Edit or the Rerun? Decomposing Recorded Repairs in Reflective Prompt Optimization</h3>
+      <h3 class="paper-title"><a href="https://arxiv.org/abs/2612.42874">Is It the Edit or the Rerun? Decomposing Recorded Repairs in Reflective Prompt Optimization</a></h3>
       <p class="paper-summary">A repaired answer does not always mean a better prompt. Across four GEPA tasks, reruns alone reproduce at least 45% of the gains attributed to edits on the original failures.</p>
       <p class="authors">Zhengtao Gui, Liner Xiang, Jingyi Guo, Weining Shen</p>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2612.42874">arXiv ↗</a><a href="https://arxiv.org/pdf/2612.42874">PDF ↗</a></div>
     </div>
   </article>
 </section>
@@ -110,3 +113,4 @@ layout: homepage
   <p>I welcome conversations about LLM evaluation, reliable experimentation, and continual learning.</p>
   <div class="contact-links"><a href="mailto:jxg6178@psu.edu">jxg6178@psu.edu ↗</a><a href="https://www.linkedin.com/in/jingyi-guo-a699a7328/">LinkedIn ↗</a><a href="https://scholar.google.com/citations?user=S6P8s3AAAAAJ&amp;hl=en">Google Scholar ↗</a><a href="./assets/files/Jingyi_Guo_Academic_CV.pdf">CV ↗</a></div>
 </section>
+
