@@ -24,7 +24,6 @@ layout: homepage
 <section class="section" id="news" aria-labelledby="news-title">
   <div class="section-heading"><h2 id="news-title">News</h2></div>
   <ul class="news-list">
-    <li><time class="news-date" datetime="2026-12-26">Dec 2026</time><span>Our papers <a href="https://arxiv.org/abs/2612.42867">Pair, Freeze, Correct</a> and <a href="https://arxiv.org/abs/2612.42874">Is It the Edit or the Rerun?</a> are now available on arXiv.</span></li>
     <li><span class="news-date">ICLR 2027</span><span><span class="news-highlight">Accepted</span> <a href="#paper-spcl">Score-Preserving Continual Lasso under Task Shift</a> has been accepted to ICLR 2027. See you in San Francisco!</span></li>
     <li><time class="news-date" datetime="2025-06">Summer 2025</time><span>I taught <strong>STAT 414: Introduction to Probability Theory</strong> at Penn State.</span></li>
     <li><time class="news-date" datetime="2024-09">Sep 2024</time><span>I joined the Statistics Ph.D. program at Penn State, supported by a University Graduate Fellowship.</span></li>
